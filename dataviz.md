@@ -3,38 +3,37 @@ title: Data Visualization
 cover-img: ["assets/img/tidytues/dandelion.png", "assets/img/tidytues/dunes.png", "assets/img/tidytues/abanico.png"]
 ---
 
-During the pandemic lockdown, I found [TidyTuesday](https://github.com/rfordatascience/tidytuesday/blob/master/README.md), an amazing online community dedicated to data visualization with the R Tidyverse. Each week, members produce creative visualizations from the same data set and share their code, making it easy for people like me to learn from others. Here, I share some of my contributions to this weekly activity.
+During the pandemic lockdown, I participated in [TidyTuesday](https://github.com/rfordatascience/tidytuesday/blob/master/README.md), a weekly community project focused on data visualization using the R tidyverse. Participants work with a common dataset and share their visualizations and code, providing an opportunity to learn from one another. Below are some of my contributions.
 
-### Energy Production in European Contries
+### Himalayan Peaks
 
-![](assets/img/tidytues/europe_energy.png)  
-[Code.](https://github.com/elidom/my_TidyTues/blob/master/TidyTues_32_Energy.Rmd)  
-
+![](assets/img/tidytues/himalayan_peaks.png)
+[Code.](https://github.com/elidom/my_TidyTues/blob/master/TidyTues_39_HimalayanPeaks.Rmd) 
 
 ### Anscombosaurus & Friends (a.k.a Find the Imposter)
 
 ![](assets/img/tidytues/anscombosaurus_and_friends.png)
 [Code.](https://github.com/elidom/my_TidyTues/blob/master/TidyTues_42_Anscombosaurus.Rmd)
 
-### The Penguins of Antarctica
- 
-![](assets/img/tidytues/palmer_penguins.png)    
-[Code.](https://github.com/elidom/my_TidyTues/blob/master/TidyTues_31_PalmerPenguins.Rmd)  
+### Energy Production in European Contries
 
-### Himalayan Peaks
-
-![](assets/img/tidytues/himalayan_peaks.png)
-[Code.](https://github.com/elidom/my_TidyTues/blob/master/TidyTues_39_HimalayanPeaks.Rmd)  
-
-### Makeup Shades
-
-![](assets/img/tidytues/beauty_bias.png)  
-[Code.](https://github.com/elidom/my_TidyTues/blob/master/week_14/BeautyBias.Rmd)
+![](assets/img/tidytues/europe_energy.png)  
+[Code.](https://github.com/elidom/my_TidyTues/blob/master/TidyTues_32_Energy.Rmd)  
 
 ### Extinct Plant Species
 
 ![](assets/img/tidytues/extinct_plants.png)  
 [Code.](https://github.com/elidom/my_TidyTues/blob/master/TidyTues_34_ExtinctPlantSpecies.Rmd)
+
+### The Penguins of Antarctica
+ 
+![](assets/img/tidytues/palmer_penguins.png)    
+[Code.](https://github.com/elidom/my_TidyTues/blob/master/TidyTues_31_PalmerPenguins.Rmd)   
+
+### Makeup Shades
+
+![](assets/img/tidytues/beauty_bias.png)  
+[Code.](https://github.com/elidom/my_TidyTues/blob/master/week_14/BeautyBias.Rmd)
 
 ### Cereal Yields in the Americas
 
