@@ -4,7 +4,7 @@ cover-img: ["assets/img/presentation_shot_comps.jpeg"]
 ---
 
 ## Posters
-**Domínguez-Arriola, M.E.**, Lam, P.C.H., Pérez, A., & Pell, M. (2026, March 7) *Conversational Engagement Modulates Neural Speech Tracking in Real-Time Dialogue* \[Poster Presentation\]. Cognitive Neuroscience Society 2027 Annual Meeting, Vancouver, Canada. [Available Here](https://github.com/elidom/home/blob/master/assets/CNS_2026_Poster.pdf)
+**Domínguez-Arriola, M.E.**, Lam, P.C.H., Pérez, A., & Pell, M. (2026, March 9) *Conversational Engagement Modulates Neural Speech Tracking in Real-Time Dialogue* \[Poster Presentation\]. Cognitive Neuroscience Society 2026 Annual Meeting, Vancouver, Canada. [Available Here](https://github.com/elidom/home/blob/master/assets/CNS_2026_Poster.pdf)
 
 **Domínguez-Arriola, M.E.**, Pérez, A., & Pell, M. (2025, April 25) *Tell Me More! Investigating Value Perception in Conversation Through Cortical Entrainment* \[Poster Presentation\]. Social & Affective Neuroscience Society Conference 2025, Chicago, USA. [Available Here](https://github.com/elidom/home/blob/master/assets/sans2025_poster-2.pdf)
 
@@ -16,6 +16,8 @@ Phillips, N., **Domínguez-Arriola, M.E.**, Rodin, J., & Polka, L. (2024, July 8
 
 ## Presentations
 **Domínguez-Arriola, M.E.** (2026, April 2). *A Neuropragmatic Investigation of Social Interaction: From What We Value to How We Coordinate in Conversation* \[Presentation\]. PhD Thesis Defense, Centre for Research on Brain, Language and Music - McGill University, Canada.
+
+**Domínguez-Arriola, M.E.**, Lam, P.C.H., Pérez, A., & Pell, M. (2026, March 7) *Conversational Engagement Modulates Neural Speech Tracking in Real-Time Dialogue* \[Blitz Talk\]. Cognitive Neuroscience Society 2026 Annual Meeting, Vancouver, Canada.
 
 Phillips, N., Rodin, J., **Domínguez-Arriola, M. E.**, Polka, L. (2025, May 1-3). *Complexity in Bilingual Infant-Directed Speech: Establishing Reliable Random Sampling and Segmentation Strategies for Daylong Recordings* \[Paper presentation\], Biennial Meeting of the Society for Research in Child Development (SRCD), Minneapolis, MN, United States.
 
