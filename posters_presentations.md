@@ -15,6 +15,8 @@ Phillips, N., **Domínguez-Arriola, M.E.**, Rodin, J., & Polka, L. (2024, July 8
 **Domínguez-Arriola, M.E.**, Olalde-Mathieu, V.E., Garza-Villarreal, E.A., & Barrios, F.A. (2021, June 1). *The Dorsolateral Prefrontal Cortex Presents Structural Variations Associated With Empathic Capacity in Psychotherapists* \[Poster Presentation\]. Organization for Human Brain Mapping 27th Annual Meeting, Virtual Conference. [Available Here](https://github.com/elidom/personal-website3/blob/master/assets/poster_ohbm_2021.pdf).
 
 ## Presentations
+**Domínguez-Arriola, M.E.** (2026, April 2). *A Neuropragmatic Investigation of Social Interaction: From What We Value to How We Coordinate in Conversation* \[Presentation\]. PhD Thesis Defense, Centre for Research on Brain, Language and Music - McGill University, Canada.
+
 Phillips, N., Rodin, J., **Domínguez-Arriola, M. E.**, Polka, L. (2025, May 1-3). *Complexity in Bilingual Infant-Directed Speech: Establishing Reliable Random Sampling and Segmentation Strategies for Daylong Recordings* \[Paper presentation\], Biennial Meeting of the Society for Research in Child Development (SRCD), Minneapolis, MN, United States.
 
 **Domínguez-Arriola, M.E.** (2025, April 10th). *Pragmatics and Disorders of Discourse*. \[Guest Lecture\]. SCSD 638 - School of Communication Sciences and Disorders, McGill University, Montreal, Canada. [Slides Available](https://github.com/elidom/home/blob/master/assets/Pragmatics%20and%20Disorders%20of%20Discourse.pdf)
