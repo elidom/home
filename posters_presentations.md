@@ -4,6 +4,8 @@ cover-img: ["assets/img/presentation_shot_comps.jpeg"]
 ---
 
 ## Posters
+**Domínguez-Arriola, M.E.**, Lam, P.C.H., Pérez, A., & Pell, M. (2026, March 7) *Conversational Engagement Modulates Neural Speech Tracking in Real-Time Dialogue* \[Poster Presentation\]. Cognitive Neuroscience Society 2027 Annual Meeting, Vancouver, Canada. [Available Here](https://github.com/elidom/home/blob/master/assets/CNS_2026_Poster.pdf)
+
 **Domínguez-Arriola, M.E.**, Pérez, A., & Pell, M. (2025, April 25) *Tell Me More! Investigating Value Perception in Conversation Through Cortical Entrainment* \[Poster Presentation\]. Social & Affective Neuroscience Society Conference 2025, Chicago, USA. [Available Here](https://github.com/elidom/home/blob/master/assets/sans2025_poster-2.pdf)
 
 Phillips, N., **Domínguez-Arriola, M.E.**, Rodin, J., & Polka, L. (2024, July 8). *How sampling affects lexical analysis of bilingual infant-directed speech in daylong audio recordings: A pilot study* \[Poster Presentation\]. International Congress of Infant Studies (ICIS) XXIV, Glasgow, Scotland. [Available Here](https://www.researchgate.net/publication/382591520_How_sampling_affects_lexical_analysis_of_bilingual_infant-directed_speech_in_daylong_audio_recordings_A_pilot_study).
