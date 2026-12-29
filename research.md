@@ -3,8 +3,8 @@ title: Research
 ---
 ## Current Projects:
 
-### What makes a conversation rewarding and conducive to social connection?
-*Under Construction*
+### Characterizing the neural mechanisms of shared social reward and connection using fMRI hyperscanning
+My postdoctoral research examines how social connection shapes, and is shaped by, the experience of reward during conversation. Using fMRI hyperscanning (simultaneous brain imaging of two interacting individuals), I investigate how neural reward signals unfold within and across conversational partners during naturalistic interactions. I am particularly interested in whether these signals differ depending on how socially connected partners are, how they relate to moment-to-moment enjoyment and feelings of connection, and whether they predict the formation and maintenance of friendships over time. A central question is whether studying reward as a shared interpersonal process offers insights beyond those gained from studying each individual in isolation.
 
 ## Past Projects:
 
